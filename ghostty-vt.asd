@@ -1,7 +1,7 @@
 (defsystem "ghostty-vt"
   :version "0.3.1"
   :description "CFFI bindings + native overlays for libghostty-vt 1.0 (Ghostty's terminal emulation library)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :defsystem-depends-on ("asdf-native")
   :depends-on ("cffi" "uiop")
