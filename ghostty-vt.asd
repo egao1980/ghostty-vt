@@ -23,7 +23,7 @@
   :properties (:cl-repo (:provides ("ghostty-vt"))))
 
 (defsystem "ghostty-vt/tests"
-  :depends-on ("ghostty-vt" "rove")
+  :depends-on ("ghostty-vt" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
